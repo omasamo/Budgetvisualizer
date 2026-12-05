@@ -2,9 +2,9 @@
   "plnenie-narodna": {
     "url": "https://opendata.mfsr.sk/mi/opendata/download/plnenie-statneho-rozpoctu-sr-v-narodnej-metodike/1",
     "path": "plnenie-narodna/plnenie-statneho-rozpoctu-sr-v-narodnej-metodike.xlsx",
-    "bytes": 185919,
-    "sha256": "cb46d7748641b2d0bfc2da7ada112a80d790dd350c3da5d062274d558772b4b7",
-    "downloaded": "2026-11-14T16:22:00Z"
+    "bytes": 186377,
+    "sha256": "eb4209237e7e6f837ab381b616519cad6ba54d9dd028eb5da9bf7b2b9c47a961",
+    "downloaded": "2026-12-05T15:52:16Z"
   },
   "szu-2020": {
     "url": "https://opendata.mfsr.sk/mi/opendata/download/tabulky-k-hotovostnemu-cerpaniu-sr-v-szu-za-rok-2020/1",
