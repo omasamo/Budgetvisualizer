@@ -9,8 +9,8 @@
   "licenceEn": "public data of MF SR",
   "licenceUrl": "https://rozpocet.sk/web/#/prehlad",
   "currentYear": 2026,
-  "currentLastMonth": 6,
-  "asOf": "2026-06-30",
+  "currentLastMonth": 9,
+  "asOf": "2026-09-30",
   "monthlyYears": [
     2016,
     2017,
@@ -38,7 +38,7 @@
     2026
   ],
   "functionYears": [],
-  "chapterMonth": 6,
+  "chapterMonth": 9,
   "chapterMonthlyYears": [],
   "orgMonthlyYears": [
     2022,
@@ -60,7 +60,7 @@
       "titleEn": "Budget Information System (rozpocet.sk), local government: Bratislava",
       "page": "https://rozpocet.sk/web/#/rozpocet/SAM/sam/0",
       "url": "https://rozpocet.sk/rest/api/",
-      "downloaded": "2026-11-20T15:43:41Z"
+      "downloaded": "2026-12-05T15:55:18Z"
     },
     {
       "id": "ba-budget",
@@ -72,5 +72,5 @@
       "reference": true
     }
   ],
-  "generated": "2026-11-20T15:43:52Z"
+  "generated": "2026-12-05T15:55:36Z"
 }
