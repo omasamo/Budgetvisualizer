@@ -47,7 +47,7 @@
     2022,
     2023
   ],
-  "chapterMonth": 9,
+  "chapterMonth": 10,
   "chapterMonthlyYears": [
     2023,
     2024,
@@ -62,7 +62,7 @@
       "titleEn": "Budget Information System (rozpocet.sk)",
       "page": "https://rozpocet.sk/web/#/rozpocet/VS/kapitoly/0",
       "url": "https://rozpocet.sk/rest/api/",
-      "downloaded": "2026-12-05T15:52:33Z"
+      "downloaded": "2026-12-20T12:45:45Z"
     },
     {
       "id": "plnenie-narodna",
@@ -105,5 +105,5 @@
       "downloaded": "2026-11-14T16:22:00Z"
     }
   ],
-  "generated": "2026-12-05T15:55:36Z"
+  "generated": "2026-12-20T12:48:33Z"
 }

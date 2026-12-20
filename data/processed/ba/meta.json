@@ -60,7 +60,7 @@
       "titleEn": "Budget Information System (rozpocet.sk), local government: Bratislava",
       "page": "https://rozpocet.sk/web/#/rozpocet/SAM/sam/0",
       "url": "https://rozpocet.sk/rest/api/",
-      "downloaded": "2026-12-05T15:55:18Z"
+      "downloaded": "2026-12-20T12:48:18Z"
     },
     {
       "id": "ba-budget",
@@ -72,5 +72,5 @@
       "reference": true
     }
   ],
-  "generated": "2026-12-05T15:55:36Z"
+  "generated": "2026-12-20T12:48:33Z"
 }
